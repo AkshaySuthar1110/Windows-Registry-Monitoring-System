@@ -1,0 +1,596 @@
+{
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\OneDrive": {
+        "hive": "HKCU",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "value_name": "OneDrive",
+        "value_data": "\"C:\\Program Files (x86)\\Microsoft OneDrive\\OneDrive.exe\" /background",
+        "type": 1,
+        "hash": "6479ca123ac7b103f9501bd96bf157e5af829998c82ca6cc3d3401f0778f7fb3",
+        "category": "Autorun (User)"
+    },
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\RiotClient": {
+        "hive": "HKCU",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "value_name": "RiotClient",
+        "value_data": "C:\\Riot Games\\Riot Client\\RiotClientServices.exe --launch-background-mode",
+        "type": 1,
+        "hash": "992d2d904f59d655f25aa6df19189652bdc27516df84c234dcd3d3cb6a2f7caf",
+        "category": "Autorun (User)"
+    },
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\Microsoft.Lists": {
+        "hive": "HKCU",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "value_name": "Microsoft.Lists",
+        "value_data": "C:\\Program Files (x86)\\Microsoft OneDrive\\23.038.0219.0001\\Microsoft.SharePoint.exe",
+        "type": 1,
+        "hash": "23134ec7306f6ce813adfd2ccdd4fc877e460a08bae335d1b1653def3309b97e",
+        "category": "Autorun (User)"
+    },
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\Steam": {
+        "hive": "HKCU",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "value_name": "Steam",
+        "value_data": "\"C:\\Program Files (x86)\\Steam\\steam.exe\" -silent",
+        "type": 1,
+        "hash": "42df7238b77fdc41c853287568f4c2ca93a09db8a0d033af4f2745527c398963",
+        "category": "Autorun (User)"
+    },
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\CanvaAutoLaunchAvailabilityCheckAgent": {
+        "hive": "HKCU",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "value_name": "CanvaAutoLaunchAvailabilityCheckAgent",
+        "value_data": "\"C:\\Users\\aksha\\AppData\\Local\\Programs\\Canva\\Canva.exe\" --start-availability-check-agent",
+        "type": 1,
+        "hash": "45835aaa62dfffa86a746976fdce858f714c38e0c28ad2696af07377d4bd1b3c",
+        "category": "Autorun (User)"
+    },
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\MicrosoftEdgeAutoLaunch_D356EAB5F2763F48CD283391C35C5575": {
+        "hive": "HKCU",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "value_name": "MicrosoftEdgeAutoLaunch_D356EAB5F2763F48CD283391C35C5575",
+        "value_data": "\"C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe\" --no-startup-window --win-session-start",
+        "type": 1,
+        "hash": "6448590a4a9a79bb5f8bb3b47010c7926ee18a2e007c2c863ea5c0d72829f094",
+        "category": "Autorun (User)"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\SecurityHealth": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "value_name": "SecurityHealth",
+        "value_data": "%windir%\\system32\\SecurityHealthSystray.exe",
+        "type": 2,
+        "hash": "faeb27ed7b34a82db4f9796ea3846935f0e160f048efe033b5d5e3441bb8dbc9",
+        "category": "Autorun (System)"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\RtkAudUService": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "value_name": "RtkAudUService",
+        "value_data": "\"C:\\WINDOWS\\System32\\RtkAudUService64.exe\" -background",
+        "type": 1,
+        "hash": "163e60d24720f1dcf3023066f19c8a076392fe174682cc139bd0db7235c8ccfd",
+        "category": "Autorun (System)"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\BraveVpnWireguardService": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "value_name": "BraveVpnWireguardService",
+        "value_data": "\"C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\151.1.93.129\\BraveVpnWireguardService\\brave_vpn_wireguard_service.exe\" --interactive",
+        "type": 1,
+        "hash": "f81ca65bc70146ebb95f699442ba74a5e7a8a02a48ee3942a9ab424bcab2f95a",
+        "category": "Autorun (System)"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\AutoRestartShell": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "AutoRestartShell",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\Background": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "Background",
+        "value_data": "0 0 0",
+        "type": 1,
+        "hash": "4a31f3538925bbcbda013611e7e88a16a04e1c6b4247892ef7b91168949d83f0",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\CachedLogonsCount": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "CachedLogonsCount",
+        "value_data": "10",
+        "type": 1,
+        "hash": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\DebugServerCommand": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "DebugServerCommand",
+        "value_data": "no",
+        "type": 1,
+        "hash": "9390298f3fb0c5b160498935d79cb139aef28e1c47358b4bbba61862b9c26e59",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\DisableBackButton": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "DisableBackButton",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\EnableSIHostIntegration": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "EnableSIHostIntegration",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\ForceUnlockLogon": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "ForceUnlockLogon",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\LegalNoticeCaption": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "LegalNoticeCaption",
+        "value_data": "",
+        "type": 1,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\LegalNoticeText": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "LegalNoticeText",
+        "value_data": "",
+        "type": 1,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\PasswordExpiryWarning": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "PasswordExpiryWarning",
+        "value_data": "5",
+        "type": 4,
+        "hash": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\PowerdownAfterShutdown": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "PowerdownAfterShutdown",
+        "value_data": "0",
+        "type": 1,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\PreCreateKnownFolders": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "PreCreateKnownFolders",
+        "value_data": "{A520A1A4-1780-4FF6-BD18-167343C5AF16}",
+        "type": 1,
+        "hash": "7b3833dff441f685f15176b842139451257cae9c0b04578d256c1c5949447198",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\ReportBootOk": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "ReportBootOk",
+        "value_data": "1",
+        "type": 1,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\Shell": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "Shell",
+        "value_data": "explorer.exe",
+        "type": 1,
+        "hash": "7592a3326e8f8297547f8c170b96b8aa8f5234027fd76593841a6574f098759c",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\ShellAppRuntime": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "ShellAppRuntime",
+        "value_data": "ShellAppRuntime.exe",
+        "type": 1,
+        "hash": "ca265b0790e0db6963cc25be79682abb9014ffbae08afddf67a06deed69ea6c3",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\ShellCritical": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "ShellCritical",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\ShellInfrastructure": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "ShellInfrastructure",
+        "value_data": "sihost.exe",
+        "type": 1,
+        "hash": "185b38ec66134f027a26a9ce666774adeed1ed2f7eb60d73eb03bbe6c0b8ed6c",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\SiHostCritical": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "SiHostCritical",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\SiHostReadyTimeOut": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "SiHostReadyTimeOut",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\SiHostRestartCountLimit": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "SiHostRestartCountLimit",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\SiHostRestartTimeGap": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "SiHostRestartTimeGap",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\VMApplet": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "VMApplet",
+        "value_data": "SystemPropertiesPerformance.exe /pagefile",
+        "type": 1,
+        "hash": "8630e2b7724394928484cb833adad22c5f5f08d78dc7477ec1c7e049fb731559",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\WinStationsDisabled": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "WinStationsDisabled",
+        "value_data": "0",
+        "type": 1,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\scremoveoption": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "scremoveoption",
+        "value_data": "0",
+        "type": 1,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\Userinit": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "Userinit",
+        "value_data": "C:\\Windows\\system32\\userinit.exe,",
+        "type": 1,
+        "hash": "f05a790df2161158f0cac52c50b19211804d4116a28632396b3b58ab4bf33173",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\LastLogOffEndTimePerfCounter": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "LastLogOffEndTimePerfCounter",
+        "value_data": "6831024954285",
+        "type": 11,
+        "hash": "e4bde54c6bf1c2780bed763ed2952b6c38ee1de55c25c45f28e79e2a4e36b2a5",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\ShutdownFlags": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "ShutdownFlags",
+        "value_data": "7",
+        "type": 4,
+        "hash": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\DisableCad": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "DisableCad",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\DisableLockWorkstation": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "DisableLockWorkstation",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\EnableFirstLogonAnimation": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "EnableFirstLogonAnimation",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\AutoLogonSID": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "AutoLogonSID",
+        "value_data": "S-1-5-21-494308466-2480838198-1583981216-1001",
+        "type": 1,
+        "hash": "0738b8992fefa33153de420bf96e4aac2f3cd708a3e62855d14b639824b5089a",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon\\LastUsedUsername": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+        "value_name": "LastUsedUsername",
+        "value_data": "aksha",
+        "type": 1,
+        "hash": "04a62ba1f3b93ee429fea41759ed8b552a85c4a44a52a6b54fe98ac38f76f298",
+        "category": "System Shell"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\ConsentPromptBehaviorAdmin": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "ConsentPromptBehaviorAdmin",
+        "value_data": "5",
+        "type": 4,
+        "hash": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\ConsentPromptBehaviorEnhancedAdmin": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "ConsentPromptBehaviorEnhancedAdmin",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\ConsentPromptBehaviorUser": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "ConsentPromptBehaviorUser",
+        "value_data": "3",
+        "type": 4,
+        "hash": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\DSCAutomationHostEnabled": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "DSCAutomationHostEnabled",
+        "value_data": "2",
+        "type": 4,
+        "hash": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableCursorSuppression": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "EnableCursorSuppression",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableFullTrustStartupTasks": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "EnableFullTrustStartupTasks",
+        "value_data": "2",
+        "type": 4,
+        "hash": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableInstallerDetection": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "EnableInstallerDetection",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableLUA": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "EnableLUA",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableSecureUIAPaths": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "EnableSecureUIAPaths",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableUIADesktopToggle": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "EnableUIADesktopToggle",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableUwpStartupTasks": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "EnableUwpStartupTasks",
+        "value_data": "2",
+        "type": 4,
+        "hash": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\EnableVirtualization": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "EnableVirtualization",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\SupportFullTrustStartupTasks": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "SupportFullTrustStartupTasks",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\SupportUwpStartupTasks": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "SupportUwpStartupTasks",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\TypeOfAdminApprovalMode": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "TypeOfAdminApprovalMode",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\ValidateAdminCodeSignatures": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "ValidateAdminCodeSignatures",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\PromptOnSecureDesktop": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "PromptOnSecureDesktop",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\dontdisplaylastusername": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "dontdisplaylastusername",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\legalnoticecaption": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "legalnoticecaption",
+        "value_data": "",
+        "type": 1,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\legalnoticetext": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "legalnoticetext",
+        "value_data": "",
+        "type": 1,
+        "hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\scforceoption": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "scforceoption",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\shutdownwithoutlogon": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "shutdownwithoutlogon",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\undockwithoutlogon": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "undockwithoutlogon",
+        "value_data": "1",
+        "type": 4,
+        "hash": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+        "category": "UAC Policies"
+    },
+    "HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System\\RunStartupScriptSync": {
+        "hive": "HKLM",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Policies\\System",
+        "value_name": "RunStartupScriptSync",
+        "value_data": "0",
+        "type": 4,
+        "hash": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+        "category": "UAC Policies"
+    },
+    "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run\\FakeMalware": {
+        "hive": "HKCU",
+        "path": "Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+        "value_name": "FakeMalware",
+        "value_data": "C:\\Users\\Public\\AppData\\malware.exe",
+        "type": 1,
+        "hash": "11646607e9a24775b78ba88cb43708d25086c2eb42449b18287556bbeec392d3",
+        "category": "Autorun (User)"
+    }
+}

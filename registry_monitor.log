@@ -1,0 +1,19 @@
+[2026-08-02 07:18:07] Creating initial registry baseline...
+[2026-08-02 07:18:07] Baseline created successfully with 65 keys saved to baseline.json.
+[2026-08-02 07:18:07] Started Monitoring System (Polling interval: 10s)... Press Ctrl+C to stop.
+[2026-08-02 07:21:37] Started Monitoring System (Polling interval: 10s)... Press Ctrl+C to stop.
+[2026-08-02 07:21:47] [ALERT - ADDED] New key detected: HKCU\Software\Microsoft\Windows\CurrentVersion\Run\FakeMalware | Value: C:\Users\Public\AppData\malware.exe
+[2026-08-02 07:21:47]   └─> MALWARE PATTERN DETECTED: Autorun path points to temporary or user-writable location.
+[2026-08-02 07:22:37] [ALERT - DELETED] Key removed: HKCU\Software\Microsoft\Windows\CurrentVersion\Run\FakeMalware | Previous Value: C:\Users\Public\AppData\malware.exe
+[2026-08-03 06:46:33] Started Monitoring System (Polling interval: 10s)... Press Ctrl+C to stop.
+[2026-08-03 06:46:43] [ALERT - MODIFIED] Key changed: HKLM\Software\Microsoft\Windows NT\CurrentVersion\Winlogon\LastLogOffEndTimePerfCounter
+  Old Value: 6022693643962
+  New Value: 6831024954285
+[2026-08-03 06:47:43] [ALERT - ADDED] New key detected: HKCU\Software\Microsoft\Windows\CurrentVersion\Run\FakeMalware | Value: C:\Users\Public\AppData\malware.exe
+[2026-08-03 06:47:43]   └─> MALWARE PATTERN DETECTED: Autorun path points to temporary or user-writable location.
+[2026-08-03 07:02:24] [ALERT - MODIFIED] Key changed: HKCU\Software\Microsoft\Windows\CurrentVersion\Run\OneDrive
+  Old Value: "C:\Users\aksha\AppData\Local\Microsoft\OneDrive\OneDrive.exe" /background
+  New Value: "C:\Program Files (x86)\Microsoft OneDrive\OneDrive.exe" /background
+[2026-08-03 07:03:33] [ALERT - MODIFIED] Key changed: HKCU\Software\Microsoft\Windows\CurrentVersion\Run\Microsoft.Lists
+  Old Value: C:\Users\aksha\AppData\Local\Microsoft\OneDrive\26.123.0628.0001\OneDrive.Sync.Service.exe
+  New Value: C:\Program Files (x86)\Microsoft OneDrive\23.038.0219.0001\Microsoft.SharePoint.exe
